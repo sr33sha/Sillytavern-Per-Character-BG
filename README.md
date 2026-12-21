@@ -24,6 +24,6 @@ You can still upload your own custom background from outside of Sillytavern, tha
 
 That's literally it.
 
-Works well with my [Chat Completion Preset](https://drive.google.com/file/d/1TRD9jCJdvN0DphOaboxBq6a_EIEYPpTz/view?usp=sharing)
+Works well with my [Modular Chat Completion Preset](https://drive.google.com/drive/folders/12PKmpHMBlhv4zWRBtAY0bYV_uIdcSzAp?usp=sharing)
 
 Goes best with its sibling extension, [Sillytavern-Character-Expressions-Helper](https://github.com/sr33sha/Sillytavern-Character-Expressions-Helper).
